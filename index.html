@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditi &amp; Rahul | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Inter:wght@400;500&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ========== Reusable SVG art (elephant, lotus, flowers, divider) ========== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6dd9a"/><stop offset=".5" stop-color="#d4a443"/><stop offset="1" stop-color="#a97b22"/>
+    </linearGradient>
+
+    <symbol id="elephant" viewBox="0 0 210 170">
+      <rect x="58" y="128" width="19" height="38" rx="8" fill="#f7f0e3" stroke="#c9a24a"/>
+      <rect x="84" y="128" width="19" height="38" rx="8" fill="#efe5d2" stroke="#c9a24a"/>
+      <rect x="118" y="128" width="19" height="38" rx="8" fill="#f7f0e3" stroke="#c9a24a"/>
+      <rect x="143" y="128" width="19" height="38" rx="8" fill="#efe5d2" stroke="#c9a24a"/>
+      <rect x="58" y="152" width="19" height="6" fill="url(#gold)"/><rect x="118" y="152" width="19" height="6" fill="url(#gold)"/>
+      <ellipse cx="102" cy="104" rx="64" ry="38" fill="#f7f0e3" stroke="#c9a24a"/>
+      <path d="M50 88 Q102 58 154 88 L148 126 L56 126 Z" fill="#8a2231" stroke="url(#gold)" stroke-width="3"/>
+      <circle cx="102" cy="104" r="10" fill="none" stroke="#f0cf86" stroke-width="2"/>
+      <circle cx="102" cy="104" r="3" fill="#f0cf86"/>
+      <rect x="82" y="58" width="40" height="14" fill="url(#gold)"/>
+      <path d="M84 58 L84 42 Q102 14 120 42 L120 58 Z" fill="url(#gold)"/>
+      <circle cx="102" cy="14" r="4" fill="url(#gold)"/><rect x="100" y="14" width="4" height="8" fill="#a97b22"/>
+      <path d="M92 58 L92 44 Q102 28 112 44 L112 58 Z" fill="#7a1f35"/>
+      <circle cx="166" cy="92" r="27" fill="#f7f0e3" stroke="#c9a24a"/>
+      <ellipse cx="148" cy="98" rx="14" ry="21" fill="#efe3cf" stroke="#c9a24a"/>
+      <path d="M180 100 Q198 124 188 152 Q183 162 177 153 Q185 130 171 114 Z" fill="#f7f0e3" stroke="#c9a24a"/>
+      <path d="M176 112 Q194 118 197 106" fill="none" stroke="#fff" stroke-width="3"/>
+      <path d="M150 74 Q166 62 182 76" fill="none" stroke="url(#gold)" stroke-width="5"/>
+      <circle cx="176" cy="86" r="2.6" fill="#3b1220"/>
+    </symbol>
+
+    <symbol id="lotus" viewBox="0 0 240 170">
+      <g fill="none" stroke="#7d9b6b" stroke-width="2.5">
+        <path d="M120 165 C95 130 40 120 22 70"/><path d="M120 165 C145 130 200 120 218 70"/>
+        <path d="M120 165 C85 140 70 110 62 60"/><path d="M120 165 C155 140 170 110 178 60"/>
+      </g>
+      <g fill="#8fae7c">
+        <ellipse cx="52" cy="112" rx="16" ry="6" transform="rotate(-30 52 112)"/><ellipse cx="188" cy="112" rx="16" ry="6" transform="rotate(30 188 112)"/>
+        <ellipse cx="82" cy="140" rx="16" ry="6" transform="rotate(-15 82 140)"/><ellipse cx="158" cy="140" rx="16" ry="6" transform="rotate(15 158 140)"/>
+      </g>
+      <g fill="#f3b9c6" stroke="#d98a9d">
+        <circle cx="22" cy="66" r="9"/><circle cx="62" cy="54" r="9"/><circle cx="218" cy="66" r="9"/><circle cx="178" cy="54" r="9"/>
+      </g>
+      <g transform="translate(120 160)">
+        <ellipse cx="-34" cy="-34" rx="14" ry="34" transform="rotate(-48 -34 -34)" fill="#f3b9c6"/>
+        <ellipse cx="34" cy="-34" rx="14" ry="34" transform="rotate(48 34 -34)" fill="#f3b9c6"/>
+        <ellipse cx="-20" cy="-44" rx="15" ry="40" transform="rotate(-24 -20 -44)" fill="#b3263c"/>
+        <ellipse cx="20" cy="-44" rx="15" ry="40" transform="rotate(24 20 -44)" fill="#b3263c"/>
+        <ellipse cx="0" cy="-52" rx="16" ry="48" fill="#8a2231"/>
+        <ellipse cx="0" cy="-48" rx="7" ry="28" fill="#f3a38f"/>
+      </g>
+    </symbol>
+
+    <symbol id="sprig" viewBox="0 0 100 200">
+      <path d="M52 195 C28 145 66 100 42 36" fill="none" stroke="#6f8f5f" stroke-width="2.5"/>
+      <g fill="#86a574">
+        <ellipse cx="34" cy="132" rx="16" ry="6" transform="rotate(-40 34 132)"/><ellipse cx="62" cy="104" rx="16" ry="6" transform="rotate(35 62 104)"/>
+        <ellipse cx="38" cy="78" rx="14" ry="5" transform="rotate(-35 38 78)"/>
+      </g>
+      <g fill="#f3b9c6" stroke="#d98a9d"><circle cx="42" cy="30" r="11"/><circle cx="58" cy="62" r="9"/><circle cx="30" cy="104" r="12"/><circle cx="62" cy="144" r="10"/></g>
+      <g fill="#fbe2e7"><circle cx="42" cy="30" r="5"/><circle cx="30" cy="104" r="6"/></g>
+    </symbol>
+
+    <symbol id="divider" viewBox="0 0 300 40">
+      <g fill="none" stroke="url(#gold)" stroke-width="2">
+        <path d="M128 24 C114 36 98 36 84 24 C70 12 54 12 42 22 C32 30 22 26 12 20"/>
+        <path d="M172 24 C186 36 202 36 216 24 C230 12 246 12 258 22 C268 30 278 26 288 20"/>
+      </g>
+      <circle cx="9" cy="20" r="3.5" fill="url(#gold)"/><circle cx="291" cy="20" r="3.5" fill="url(#gold)"/>
+      <g transform="translate(150 30)">
+        <ellipse cx="-9" cy="-9" rx="5" ry="13" transform="rotate(-40 -9 -9)" fill="#f6c6d0"/>
+        <ellipse cx="9" cy="-9" rx="5" ry="13" transform="rotate(40 9 -9)" fill="#f6c6d0"/>
+        <ellipse cx="0" cy="-12" rx="6" ry="15" fill="#fbe2e7"/>
+      </g>
+    </symbol>
+
+    <symbol id="mandala" viewBox="0 0 100 100">
+      <g fill="currentColor" transform="translate(50 50)">
+        <ellipse rx="7" ry="26" cy="-26"/><ellipse rx="7" ry="26" cy="-26" transform="rotate(45)"/>
+        <ellipse rx="7" ry="26" cy="-26" transform="rotate(90)"/><ellipse rx="7" ry="26" cy="-26" transform="rotate(135)"/>
+        <ellipse rx="7" ry="26" cy="-26" transform="rotate(180)"/><ellipse rx="7" ry="26" cy="-26" transform="rotate(225)"/>
+        <ellipse rx="7" ry="26" cy="-26" transform="rotate(270)"/><ellipse rx="7" ry="26" cy="-26" transform="rotate(315)"/>
+      </g>
+      <circle cx="50" cy="50" r="10" fill="#fff6e6"/><circle cx="50" cy="50" r="5" fill="#c9962f"/>
+    </symbol>
+
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<!-- ========== Music button ========== -->
+<!-- <button class="music" id="music" aria-label="Toggle music">
+  <svg viewBox="0 0 24 24" width="16" height="16"><path d="M3 9v6h4l5 4V5L7 9H3z" fill="currentColor"/><path class="waves" d="M15 8.5a5 5 0 0 1 0 7M17.5 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+</button> -->
+<audio id="bgm" src="audio/music.mp3" loop preload="none"></audio>
+
+
+<!-- ========== 1. Gate (opening curtain) ========== -->
+<div class="gate" id="gate">
+  <div class="gate-half top">
+    <svg class="sprig l"><use href="#sprig"/></svg>
+    <svg class="sprig r"><use href="#sprig"/></svg>
+  </div>
+  <div class="gate-half bottom">
+    <svg class="ele l"><use href="#elephant"/></svg>
+    <svg class="ele r"><use href="#elephant"/></svg>
+  </div>
+  <p class="gate-hint">Tap to open</p>
+</div>
+
+<main>
+  <!-- ========== 2. Hero ========== -->
+  <section class="hero" id="hero">
+    <h1 class="names reveal">Aditi <span>&amp;</span> Rahul</h1>
+    <p class="hero-sub reveal">are getting married</p>
+
+    <svg class="scene" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e3efec"/><stop offset="1" stop-color="#f7efe2"/></linearGradient>
+        <linearGradient id="tree" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3f5e3f"/><stop offset="1" stop-color="#244327"/></linearGradient>
+        <pattern id="arches" width="34" height="60" patternUnits="userSpaceOnUse">
+          <rect width="34" height="60" fill="#f6ecd8"/><path d="M6 60 V28 Q17 8 28 28 V60 Z" fill="#e5cfa6"/>
+        </pattern>
+        <g id="mandap">
+          <rect x="470" y="318" width="260" height="14" fill="#f3e6cd"/><rect x="490" y="306" width="220" height="12" fill="#f8eedb"/>
+          <rect x="520" y="190" width="160" height="116" fill="#fbf2e0"/>
+          <path d="M526 306 V200 Q600 150 674 200 V306" fill="#fff9ec" stroke="#e5cfa6" stroke-width="3"/>
+          <rect x="506" y="176" width="188" height="20" fill="#f3e6cd"/><rect x="498" y="164" width="204" height="14" fill="#fbf2e0"/>
+          <g fill="#c24a63"><circle cx="520" cy="166" r="9"/><circle cx="550" cy="160" r="10"/><circle cx="582" cy="164" r="9"/><circle cx="618" cy="164" r="9"/><circle cx="650" cy="160" r="10"/><circle cx="680" cy="166" r="9"/></g>
+          <g fill="#f4b7a7"><circle cx="536" cy="164" r="8"/><circle cx="566" cy="160" r="8"/><circle cx="600" cy="158" r="9"/><circle cx="634" cy="160" r="8"/><circle cx="664" cy="164" r="8"/></g>
+          <path d="M498 178 Q512 250 506 306 H528 Q530 250 520 190Z" fill="#7a1f35"/><path d="M702 178 Q688 250 694 306 H672 Q670 250 680 190Z" fill="#7a1f35"/>
+          <path d="M520 190 Q540 260 534 306 H552 Q556 250 540 190Z" fill="#f0d9a8"/><path d="M680 190 Q660 260 666 306 H648 Q644 250 660 190Z" fill="#f0d9a8"/>
+          <g stroke="#d9b36a" stroke-width="1.5"><path d="M570 196 V240"/><path d="M600 196 V252"/><path d="M630 196 V236"/></g>
+          <g fill="#e9c372"><circle cx="570" cy="244" r="5"/><circle cx="600" cy="256" r="5"/><circle cx="630" cy="240" r="5"/></g>
+          <rect x="560" y="288" width="26" height="18" fill="#b9792b"/><rect x="614" y="288" width="26" height="18" fill="#b9792b"/>
+        </g>
+      </defs>
+      <!-- side arcades -->
+      <polygon points="0,225 470,285 470,332 0,360" fill="url(#arches)"/>
+      <polygon points="1200,225 730,285 730,332 1200,360" fill="url(#arches)"/>
+      <!-- trees -->
+      <g fill="url(#tree)">
+        <ellipse cx="120" cy="290" rx="34" ry="86"/><ellipse cx="300" cy="300" rx="22" ry="62"/><ellipse cx="400" cy="320" rx="15" ry="40"/>
+        <ellipse cx="1080" cy="290" rx="34" ry="86"/><ellipse cx="900" cy="300" rx="22" ry="62"/><ellipse cx="800" cy="320" rx="15" ry="40"/>
+      </g>
+      <g fill="#f1c6cf" opacity=".9"><circle cx="210" cy="300" r="26"/><circle cx="990" cy="300" r="26"/><circle cx="350" cy="322" r="20"/><circle cx="850" cy="322" r="20"/></g>
+      <use href="#mandap"/>
+      <!-- pool + reflection -->
+      <rect x="0" y="332" width="1200" height="90" fill="url(#water)"/>
+      <use href="#mandap" transform="translate(0 664) scale(1 -1)" opacity=".18"/>
+      <rect x="0" y="332" width="1200" height="90" fill="url(#water)" opacity=".55"/>
+      <!-- lanterns & diyas -->
+      <g fill="#e2a944"><rect x="40" y="320" width="26" height="40" rx="4"/><rect x="1134" y="320" width="26" height="40" rx="4"/><rect x="190" y="330" width="20" height="30" rx="3"/><rect x="990" y="330" width="20" height="30" rx="3"/></g>
+      <g fill="#ffe7a1"><circle cx="53" cy="340" r="9"/><circle cx="1147" cy="340" r="9"/><circle cx="200" cy="346" r="7"/><circle cx="1000" cy="346" r="7"/></g>
+      <g fill="#d99a35"><ellipse cx="300" cy="372" rx="18" ry="6"/><ellipse cx="900" cy="372" rx="18" ry="6"/><ellipse cx="450" cy="382" rx="14" ry="5"/><ellipse cx="750" cy="382" rx="14" ry="5"/></g>
+      <g fill="#f4a8b8"><ellipse cx="380" cy="392" rx="22" ry="7"/><ellipse cx="820" cy="392" rx="22" ry="7"/><ellipse cx="600" cy="400" rx="26" ry="8"/></g>
+    </svg>
+    <div class="scroll-cue">scroll</div>
+  </section>
+
+  <!-- ========== 3. Scroll #1 (family) ========== -->
+  <section class="scroll-sec" data-pin="unroll">
+    <div class="sticky">
+      <div class="scroll">
+        <div class="rod"></div>
+        <div class="paper">
+          <div class="paper-inner">
+            <p class="small">With the blessings of</p>
+            <p class="big">Shri. Krishnalal Sharma &amp; Smt. Rukhmini Sharma</p>
+            <svg class="orn"><use href="#divider"/></svg>
+            <p class="small">Together with their families</p>
+            <p class="big">request the honour of your presence at the wedding of</p>
+            <p class="name">Chi. Rahul Sharma</p>
+            <p class="small">Son of</p>
+            <p class="big">Shri. Jitendra Sharma<br>&amp;<br>Smt. Anjana Bhavnani</p>
+            <p class="small">Grandson of</p>
+            <p class="big">Late Shri. Krishnalal Sharma<br>&amp;<br>Late Smt. Rukhmini Sharma</p>
+            <svg class="orn"><use href="#divider"/></svg>
+            <p class="name">Chi. Aditi Verma</p>
+            <p class="small">Daughter of</p>
+            <p class="big">Shri. Mahesh Verma<br>&amp;<br>Smt. Sunita Verma</p>
+            <svg class="orn"><use href="#divider"/></svg>
+          </div>
+        </div>
+        <div class="rod"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band"></div>
+
+  <!-- ========== 4. Save the date ========== -->
+  <section class="save" id="save">
+    <div class="sparkles" id="sparkles"></div>
+    <svg class="lotus"><use href="#lotus"/></svg>
+    <div class="dates">
+      <svg class="ele-s l"><use href="#elephant"/></svg>
+      <div class="box"><span class="tag">Date</span><div class="reel" data-list="04,17,09,22,11"></div></div>
+      <div class="box"><span class="tag">Month</span><div class="reel" data-list="JAN,MAR,JUL,DEC,OCT"></div></div>
+      <div class="box"><span class="tag">Year</span><div class="reel" data-list="2023,2024,2025,2027,2026"></div></div>
+      <svg class="ele-s r"><use href="#elephant"/></svg>
+    </div>
+    <p class="std">Save the Date</p>
+  </section>
+
+  <!-- ========== 5. Gallery (hanging frames, horizontal scroll) ========== -->
+  <section class="gallery" data-pin="gallery">
+    <div class="sticky wall">
+      <div class="rope"></div>
+      <div class="track">
+        <figure class="frame photo" style="--img:url(images/photo-1.jpg);--c1:#e9b7a6;--c2:#9fb78d"><div class="pic"></div><figcaption>#howitstarted</figcaption></figure>
+        <figure class="frame text"><p>Some stories begin with grand gestures. Ours started with a simple conversation.</p></figure>
+        <figure class="frame photo wide" style="--img:url(images/photo-2.jpg);--c1:#f2b27c;--c2:#5c78a8"><div class="pic"></div><figcaption>#adventures</figcaption></figure>
+        <figure class="frame text"><p>Friendship grew into something more, and we realized life's best moments were the ones we shared together.</p></figure>
+        <figure class="frame photo" style="--img:url(images/photo-3.jpg);--c1:#d8c0e4;--c2:#e2a48f"><div class="pic"></div><figcaption>#theloveletter</figcaption></figure>
+        <figure class="frame text"><p>And now, we can't wait to begin our forever with you by our side.</p></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 6. Events ========== -->
+  <section class="events" id="events">
+    <div class="cards">
+      <article class="card" style="--accent:#d9622b">
+        <div class="art"><svg><use href="#mandala"/></svg></div>
+        <h3>Mehendi</h3>
+        <div class="loc"><p>Sharma Residence, Jaipur</p><a href="https://maps.google.com/?q=Jaipur" target="_blank" rel="noopener" aria-label="Location"><svg><use href="#pin"/></svg></a></div>
+        <div class="when"><span>Sat, 10 Oct 2026</span><small>4:00 PM</small></div>
+      </article>
+      <article class="card" style="--accent:#e5a823">
+        <div class="art"><svg><use href="#mandala"/></svg></div>
+        <h3>Haldi</h3>
+        <div class="loc"><p>Sharma Residence, Jaipur</p><a href="https://maps.google.com/?q=Jaipur" target="_blank" rel="noopener" aria-label="Location"><svg><use href="#pin"/></svg></a></div>
+        <div class="when"><span>Sat, 10 Oct 2026</span><small>11:00 AM</small></div>
+      </article>
+      <article class="card" style="--accent:#b3263c">
+        <div class="art"><svg><use href="#mandala"/></svg></div>
+        <h3>Vivaah</h3>
+        <div class="loc"><p>Sharma Residence, Jaipur</p><a href="https://maps.google.com/?q=Jaipur" target="_blank" rel="noopener" aria-label="Location"><svg><use href="#pin"/></svg></a></div>
+        <div class="when"><span>Sun, 11 Oct 2026</span><small>8:00 PM</small></div>
+      </article>
+      <article class="card" style="--accent:#c97a8f">
+        <div class="art"><svg><use href="#mandala"/></svg></div>
+        <h3>Reception</h3>
+        <div class="loc"><p>Sharma Residence, Jaipur</p><a href="https://maps.google.com/?q=Jaipur" target="_blank" rel="noopener" aria-label="Location"><svg><use href="#pin"/></svg></a></div>
+        <div class="when"><span>Mon, 12 Oct 2026</span><small>8:00 PM</small></div>
+      </article>
+    </div>
+    <svg class="orn-gold"><use href="#divider"/></svg>
+  </section>
+
+  <!-- ========== 7. Scroll #2 (notes) ========== -->
+  <section class="scroll-sec light" data-pin="unroll">
+    <div class="sticky">
+      <div class="scroll">
+        <div class="rod"></div>
+        <div class="paper">
+          <div class="paper-inner">
+            <p class="small">With love &amp; blessings from</p>
+            <p class="big">Smt. Asha Gupta &amp; Family (Bua)<br>Shri Rajendra Mehta &amp; Family (Mama-Mami)</p>
+            <svg class="orn"><use href="#divider"/></svg>
+            <p class="small">Please note</p>
+            <p class="big">- Complimentary valet parking is available at the main entrance of The Grand Oak Estate for our wedding day.<br>- Kindly confirm your presence before 1st October.</p>
+            <svg class="orn"><use href="#divider"/></svg>
+          </div>
+        </div>
+        <div class="rod"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 8. Links + sunset footer ========== -->
+  <section class="links">
+    <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></a>
+    <a href="https://maps.google.com/?q=Jaipur" target="_blank" rel="noopener" aria-label="Location"><svg viewBox="0 0 24 24"><use href="#pin"/></svg></a>
+    <a href="#" id="ics" aria-label="Add to calendar"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.8"/><circle cx="9" cy="15" r="1.2" fill="currentColor"/><circle cx="13" cy="15" r="1.2" fill="currentColor"/><circle cx="17" cy="15" r="1.2" fill="currentColor"/></svg></a>
+  </section>
+
+  <footer class="sunset">
+    <div class="clouds"></div>
+    <div class="gatefoot"><p>Aditi &amp; Rahul</p><small>10 · 11 · 12 October 2026 · Jaipur</small></div>
+  </footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
